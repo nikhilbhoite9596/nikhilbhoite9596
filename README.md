@@ -8,11 +8,11 @@ Austin, TX | [LinkedIn](https://www.linkedin.com/in/nikhil-bhoite/) | [Email](ma
 
 ### Three Independent Live Industrial AI Workbenches
 
-| Workbench | Physical Domain | Verified Release Baseline | Live App & Source |
+| Workbench | Physical Domain | Verification Proof | Links |
 | :--- | :--- | :--- | :--- |
-| **Stamping Expert** | High-volume sheet-metal physics (Blanking, Tandem, Transfer, Hot Stamping PHS & 3D Laser) + DMAIC/SPC triage | **`v5.7` (Closed)** - `213/213` tests - `14/14` E2E - `10/10` frozen SHA-256 hashes - Green CI | [Live App](https://nikhilbhoite9596.github.io/stamping-expert/) \| [Repo](https://github.com/nikhilbhoite9596/stamping-expert) |
-| **DataCenter IQ** | AI compute white-space NPI, electrical/thermal/pump-curve validation, L1-L5 commissioning & blast-radius gating | **`v1.5.2` (Closed)** - `201/201` pytest - `0` ruff errors - `5/5` live SHA-256 parity | [Live App](https://nikhilbhoite9596.github.io/ai-native-datacenter-npi-intelligence/) \| [Repo](https://github.com/nikhilbhoite9596/ai-native-datacenter-npi-intelligence) |
-| **EnergyScale IQ** | Plant-scale power, central utilities (`KO->IFB/IFP/IFC`), MOC propagation, PHA/HAZOP gates & BESS microgrids | **`v1.0` (Foundation)** - `4` deterministic engines - `14/14` pytest - `0` ruff errors | [Live App](https://nikhilbhoite9596.github.io/energyscale-iq/) \| [Repo](https://github.com/nikhilbhoite9596/energyscale-iq) |
+| **Stamping Expert** | High-volume sheet-metal physics (Blanking, Tandem, Transfer, Hot Stamping PHS & 3D Laser) + DMAIC/SPC triage | `213/213` tests - `14/14` E2E - `10/10` SHA-256 parity - Green CI | [Live App](https://nikhilbhoite9596.github.io/stamping-expert/) \| [Repo](https://github.com/nikhilbhoite9596/stamping-expert) |
+| **DataCenter IQ** | AI compute white-space NPI, electrical/thermal/pump-curve validation, L1-L5 commissioning & blast-radius gating | `201/201` pytest - `0` ruff errors - `5/5` live SHA-256 parity | [Live App](https://nikhilbhoite9596.github.io/ai-native-datacenter-npi-intelligence/) \| [Repo](https://github.com/nikhilbhoite9596/ai-native-datacenter-npi-intelligence) |
+| **EnergyScale IQ** | Plant-scale power, central utilities (`KO->IFB/IFP/IFC`), MOC propagation, PHA/HAZOP gates & BESS microgrids | `4` deterministic engines - `14/14` pytest - `0` ruff errors | [Live App](https://nikhilbhoite9596.github.io/energyscale-iq/) \| [Repo](https://github.com/nikhilbhoite9596/energyscale-iq) |
 
 ---
 
